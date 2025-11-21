@@ -1,0 +1,54 @@
+{
+  "dataPasien": [
+    {
+      "id_pasien": 1,
+      "nama_pasien": "Nezuko",
+      "umur_pasien": 30,
+      "nakes": "Dr. Megumi",
+      "alamat": "Surakarta",
+      "statusTerapi": "Aktif",
+      "resikoPutusObat": "Rendah",
+      "progressTerapi": "70%"
+    },
+    {
+      "id_pasien": 2,
+      "nama_pasien": "Zenitsu",
+      "umur_pasien": 25,
+      "nakes": "Dr. Megumi",
+      "alamat": "Solo",
+      "statusTerapi": "Aktif",
+      "resikoPutusObat": "Sedang",
+      "progressTerapi": "50%"
+    },
+    {
+      "id_pasien": 3,
+      "nama_pasien": "Sasuke",
+      "umur_pasien": 25,
+      "nakes": "Dr. Megumi",
+      "alamat": "Karanganyar",
+      "statusTerapi": "Selesai",
+      "resikoPutusObat": "Rendah",
+      "progressTerapi": "100%"
+    },
+    {
+      "id_pasien": 4,
+      "nama_pasien": "Gevin",
+      "umur_pasien": 25,
+      "nakes": "Dr. Megumi",
+      "alamat": "Sukoharjo",
+      "statusTerapi": "Aktif",
+      "resikoPutusObat": "Tinggi",
+      "progressTerapi": "40%"
+    },
+    {
+      "id_pasien": 5,
+      "nama_pasien": "Muichiro",
+      "umur_pasien": 25,
+      "nakes": "Dr. Megumi",
+      "alamat": "Boyolali",
+      "statusTerapi": "Aktif",
+      "resikoPutusObat": "Sedang",
+      "progressTerapi": "60%"
+    }
+  ]
+}
